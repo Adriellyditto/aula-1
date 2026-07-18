@@ -1,0 +1,18 @@
+.caixaTexto{
+    font-size: 23px;
+    color: blueviolet;
+    padding-left: 32px;
+}
+
+.botao{
+    font-size: 32px;
+}
+.vermelho{
+    background-color: red;
+}
+.azul{
+    background-color: blue;
+}
+.amarelo{
+    background-color: yellow;
+}
